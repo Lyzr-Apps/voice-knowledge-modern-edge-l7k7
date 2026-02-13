@@ -1,0 +1,8 @@
+{
+  "agent_name": "Product Voice Assistant",
+  "agent_id": "698f0258e3e5b5e3c4815c5c",
+  "description": "Handles real-time voice conversations about product information, searches knowledge base to answer customer support queries, FAQs, troubleshooting questions, and technical specification inquiries",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

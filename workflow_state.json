@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Product Voice Assistant",
+      "agent_id": "698f0258e3e5b5e3c4815c5c",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "698f02487049059138db002f"
+    }
+  ]
+}

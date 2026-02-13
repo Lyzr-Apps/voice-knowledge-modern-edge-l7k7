@@ -1,0 +1,55 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Voice Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "product_voice_assistant",
+        "type": "Agent",
+        "label": "Product Voice Assistant",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Voice Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "product_voice_assistant"
+      },
+      {
+        "source": "product_voice_assistant",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "product_voice_assistant",
+      "agent_id": "698f0258e3e5b5e3c4815c5c",
+      "name": "Product Voice Assistant",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "698f02487049059138db002f",
+      "rag_name": "productdocumentationkbrbwk",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "voice_config": {
+        "provider": "openai",
+        "voice": "sage",
+        "input_mode": "speech",
+        "output_mode": "speech"
+      }
+    }
+  ]
+}
